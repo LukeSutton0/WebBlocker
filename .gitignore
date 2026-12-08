@@ -1,0 +1,5 @@
+# Personal block list
+blocklist.txt
+
+# Shortcut contains machine-specific absolute paths
+*.lnk

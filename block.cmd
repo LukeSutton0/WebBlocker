@@ -1,0 +1,3 @@
+@echo off
+rem Convenience wrapper: block add reddit.com / block off / block list ...
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0WebBlocker.ps1" %*
