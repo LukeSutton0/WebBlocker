@@ -1,4 +1,4 @@
-# WebBlocker
+﻿# WebBlocker
 
 A small personal website blocker for Windows. It blocks sites by adding them to the Windows hosts file, so the block applies to every browser and app on the PC.
 
@@ -29,7 +29,7 @@ The bar at the top is green when blocking is on and red when it's off.
 
 ## Command line
 
-`block.cmd` runs the same features from a terminal in this folder:
+`block.cmd` runs the same features from a terminal in this folder. In PowerShell, type `.\block` instead of `block`.
 
 | Command | What it does |
 | --- | --- |
